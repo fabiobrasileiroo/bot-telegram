@@ -1,0 +1,19 @@
+{
+  "name": "telegram-promo-bot",
+  "version": "1.0.0",
+  "description": "Bot para monitorar promoções de notebooks no Telegram",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": ["telegram", "bot", "promoções", "notebooks"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "telegram": "^2.22.2",
+    "dotenv": "^16.3.1",
+    "input": "^1.0.1"
+  }
+}
