@@ -1,6 +1,6 @@
 # 🤖 Bot de Promoções de Notebooks no Telegram
 
-Bot automatizado que monitora grupos do Telegram em busca de promoções de notebooks (especialmente Dell G15, acer 15, lenovo loq , i7 + RTX 3050) e te notifica quando encontrar bons preços ;)
+Bot automatizado que monitora grupos do Telegram em busca de promoções de notebooks (especialmente Dell G15, acer v15, lenovo loq , i7 + RTX 3050) e te notifica quando encontrar bons preços ;)
 
 ## 🎯 Funcionalidades
 
